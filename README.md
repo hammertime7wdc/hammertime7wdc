@@ -4,7 +4,6 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=hammertime7wdc&color=ff6b35&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/hammertime7wdc?style=for-the-badge&color=ff6b35&logo=github)
 
 </div>
