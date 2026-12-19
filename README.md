@@ -4,7 +4,6 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=hammertime7wdc&color=ff6b35&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/hammertime7wdc?style=for-the-badge&color=ff6b35&logo=github)
 
 </div>
@@ -20,7 +19,7 @@
 <td valign="middle">
 
 - **Computer Science Student** at CSPC
-- Learning and focusing on **Python Backend Development, SQL & Database Design**
+- Learning and focusing on **Python Backend Development, SQL & Database Design** (for now)
 - Working on scalable software projects (for now)
 - Aiming to get really good at **image recognition and computer vision**
 - Fueled by speed, precision, and caffeine
