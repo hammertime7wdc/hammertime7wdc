@@ -48,7 +48,7 @@
 **DevOps, Cloud & Tools**
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,supabase" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,supabase,latex" alt="Tools" />
 </a>
 
 </div>
